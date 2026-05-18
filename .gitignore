@@ -1,0 +1,23 @@
+# Laravel
+api/vendor/
+api/.env
+api/.env.backup
+api/.env.production
+api/storage/app/public/
+api/storage/logs/
+api/bootstrap/cache/
+
+# Vue / Node
+ui/node_modules/
+ui/dist/
+ui/.env
+ui/.env.local
+ui/.env.*.local
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
